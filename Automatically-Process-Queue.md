@@ -6,5 +6,7 @@ The easiest way to get sSMTP-Reloaded to process the queue automatically is to r
 
 ### Systemd Timers
 sSMTP-Reloaded ship with both system-wide and user-wide systemd timer units. These can be enabled with the following commands:
-`systemctl start ssmtp.timer
-systemctl enable ssmtp.timer`
+```
+systemctl start ssmtp.timer
+systemctl enable ssmtp.timer
+```
