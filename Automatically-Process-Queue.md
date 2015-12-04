@@ -15,7 +15,7 @@ Or to start a user timer:
 $ systemctl --user start ssmtp.timer
 $ systemctl --user enable ssmtp.timer
 ```
-By default these timers will fire every 10 mininutes. To configure a custom interval simply run `systemctl edit ssmtp.timer` and type the following on the text editor (adjust the interval as needed):
+By default these timers will fire every 10 minutes. To configure a custom interval simply run `systemctl edit ssmtp.timer` and type the following on the text editor (adjust the interval as needed):
 ```
 [Timer]
 OnUnitActiveSec=1min
